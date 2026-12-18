@@ -1,0 +1,28 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "portable-mingw-release",
+      "displayName": "Portable MinGW Release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": "${sourceDir}/.tools/winlibs/bin/g++.exe",
+        "CMAKE_MAKE_PROGRAM": "${sourceDir}/.tools/winlibs/bin/ninja.exe",
+        "CMAKE_PREFIX_PATH": "${sourceDir}/.tools/sfml"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "portable-mingw-release",
+      "configurePreset": "portable-mingw-release"
+    }
+  ]
+}

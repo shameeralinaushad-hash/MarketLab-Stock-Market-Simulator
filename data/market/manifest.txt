@@ -1,0 +1,44 @@
+status=DOWNLOADED
+provider=Yahoo Finance via yfinance
+retrieved_at_utc=2026-12-18T04:32:47.117979+00:00
+yfinance_version=1.8.0
+period=6mo
+interval=1d
+instrument_count=31
+observation_count=3939
+tickers=AAPL,MSFT,NVDA,GOOGL,AMZN,TSLA,JPM,XOM,JNJ,WMT,META,AMD,ORCL,CRM,NFLX,DIS,BAC,GS,V,UNH,PFE,KO,PG,HD,CAT,^IXIC,^GSPC,^DJI,GC=F,SI=F,CL=F
+price_field=Close with auto_adjust=True
+prices_are_live=false
+usage_note=yfinance is not affiliated with Yahoo; review Yahoo terms and redistribution rights.
+instrument_summary:
+  AAPL: 127 rows, 2026-06-18 through 2026-12-17
+  MSFT: 127 rows, 2026-06-18 through 2026-12-17
+  NVDA: 127 rows, 2026-06-18 through 2026-12-17
+  GOOGL: 127 rows, 2026-06-18 through 2026-12-17
+  AMZN: 127 rows, 2026-06-18 through 2026-12-17
+  TSLA: 127 rows, 2026-06-18 through 2026-12-17
+  JPM: 127 rows, 2026-06-18 through 2026-12-17
+  XOM: 127 rows, 2026-06-18 through 2026-12-17
+  JNJ: 127 rows, 2026-06-18 through 2026-12-17
+  WMT: 127 rows, 2026-06-18 through 2026-12-17
+  META: 126 rows, 2026-06-18 through 2026-12-16
+  AMD: 127 rows, 2026-06-18 through 2026-12-17
+  ORCL: 127 rows, 2026-06-18 through 2026-12-17
+  CRM: 127 rows, 2026-06-18 through 2026-12-17
+  NFLX: 127 rows, 2026-06-18 through 2026-12-17
+  DIS: 127 rows, 2026-06-18 through 2026-12-17
+  BAC: 127 rows, 2026-06-18 through 2026-12-17
+  GS: 127 rows, 2026-06-18 through 2026-12-17
+  V: 127 rows, 2026-06-18 through 2026-12-17
+  UNH: 127 rows, 2026-06-18 through 2026-12-17
+  PFE: 127 rows, 2026-06-18 through 2026-12-17
+  KO: 127 rows, 2026-06-18 through 2026-12-17
+  PG: 127 rows, 2026-06-18 through 2026-12-17
+  HD: 127 rows, 2026-06-18 through 2026-12-17
+  CAT: 127 rows, 2026-06-18 through 2026-12-17
+  ^IXIC: 127 rows, 2026-06-18 through 2026-12-17
+  ^GSPC: 127 rows, 2026-06-18 through 2026-12-17
+  ^DJI: 127 rows, 2026-06-18 through 2026-12-17
+  GC=F: 128 rows, 2026-06-17 through 2026-12-17
+  SI=F: 128 rows, 2026-06-17 through 2026-12-17
+  CL=F: 128 rows, 2026-06-17 through 2026-12-17

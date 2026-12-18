@@ -1,0 +1,32 @@
+symbol,name,sector,type,tradable
+AAPL,Apple Inc.,Technology,STOCK,true
+MSFT,Microsoft Corporation,Technology,STOCK,true
+NVDA,NVIDIA Corporation,Semiconductors,STOCK,true
+GOOGL,Alphabet Inc.,Communication Services,STOCK,true
+AMZN,Amazon.com Inc.,Consumer Discretionary,STOCK,true
+TSLA,Tesla Inc.,Consumer Discretionary,STOCK,true
+JPM,JPMorgan Chase & Co.,Financials,STOCK,true
+XOM,Exxon Mobil Corporation,Energy,STOCK,true
+JNJ,Johnson & Johnson,Healthcare,STOCK,true
+WMT,Walmart Inc.,Consumer Staples,STOCK,true
+META,Meta Platforms Inc.,Communication Services,STOCK,true
+AMD,Advanced Micro Devices Inc.,Semiconductors,STOCK,true
+ORCL,Oracle Corporation,Technology,STOCK,true
+CRM,Salesforce Inc.,Technology,STOCK,true
+NFLX,Netflix Inc.,Communication Services,STOCK,true
+DIS,The Walt Disney Company,Communication Services,STOCK,true
+BAC,Bank of America Corporation,Financials,STOCK,true
+GS,Goldman Sachs Group Inc.,Financials,STOCK,true
+V,Visa Inc.,Financials,STOCK,true
+UNH,UnitedHealth Group Inc.,Healthcare,STOCK,true
+PFE,Pfizer Inc.,Healthcare,STOCK,true
+KO,Coca-Cola Company,Consumer Staples,STOCK,true
+PG,Procter & Gamble Company,Consumer Staples,STOCK,true
+HD,Home Depot Inc.,Consumer Discretionary,STOCK,true
+CAT,Caterpillar Inc.,Industrials,STOCK,true
+^IXIC,NASDAQ Composite,Index,INDEX,false
+^GSPC,S&P 500,Index,INDEX,false
+^DJI,Dow Jones Industrial Average,Index,INDEX,false
+GC=F,Gold Futures,Commodities,COMMODITY,true
+SI=F,Silver Futures,Commodities,COMMODITY,true
+CL=F,Crude Oil Futures,Commodities,COMMODITY,true
