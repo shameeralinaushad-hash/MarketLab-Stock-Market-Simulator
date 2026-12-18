@@ -2,17 +2,6 @@
 
 A C++17 + SFML 3 desktop application for exploring 25 real US equities, 3 market indices and 3 commodities (gold, silver and crude oil), viewing historical prices, receiving explainable BUY / HOLD / SELL trend signals, and paper-trading with virtual USD.
 
-## Read these documents in order
-
-1. [`docs/PROJECT_PLAN.md`] — scope, requirements, acceptance criteria.
-2. [`docs/ARCHITECTURE.md`] — modules, class responsibilities, data-structure design.
-3. [`docs/UI_UX_SPEC.md`] — visual direction, screens, interaction behavior.
-4. [`docs/DATA_AND_MARKET_FEED.md`] — selected tickers, real-data acquisition, CSV formats.
-5. [`docs/IMPLEMENTATION_ROADMAP.md`] — implementation phases and task order.
-6. [`docs/TEST_PLAN.md`] — required tests and evidence.
-7. [`AGENT_INSTRUCTIONS.md`] — execution rules for the coding agent.
-8. [AGENTS.md](AGENTS.md) — project state and verified commands.
-
 ## Non-negotiable project decisions
 
 - C++17, SFML 3, CMake.
