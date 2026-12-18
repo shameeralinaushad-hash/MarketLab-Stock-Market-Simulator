@@ -1,4 +1,4 @@
-# Stock Market Simulator — Agent Execution Pack
+# Stock Market Simulator
 
 A C++17 + SFML 3 desktop application for exploring 25 real US equities, 3 market indices and 3 commodities (gold, silver and crude oil), viewing historical prices, receiving explainable BUY / HOLD / SELL trend signals, and paper-trading with virtual USD.
 
